@@ -1,0 +1,27 @@
+<Solution>
+  <Project Path="catorce/catorce.csproj" Id="2e2ee2c0-93c1-4831-b4c5-3bb050fb160c" />
+  <Project Path="cinco/cinco.csproj" />
+  <Project Path="cuatro/cuatro.csproj" />
+  <Project Path="diecinueve/diecinueve.csproj" Id="d27c356c-91e4-4b02-9cb1-290ffb9f1a9f" />
+  <Project Path="dieciocho/dieciocho.csproj" Id="048d34d9-2c68-42fd-bc50-15f63969d60f" />
+  <Project Path="dieciseis/dieciseis.csproj" Id="8780ebab-2ec8-44d2-842a-d719232b073d" />
+  <Project Path="diecisiete/diecisiete.csproj" Id="55b7031c-c8ed-40e2-85a4-d4a98e406ca0" />
+  <Project Path="diez/diez.csproj" Id="da143b57-e260-41a8-85e5-b4ce352f7114" />
+  <Project Path="doce/doce.csproj" Id="33288ee8-c83c-472f-ab20-f60ff4d4b985" />
+  <Project Path="dos/dos.csproj" />
+  <Project Path="nueve/nueve.csproj" Id="b6c3de20-5c6a-496b-8b7a-0789953a06f1" />
+  <Project Path="ocho/ocho.csproj" Id="7632868d-7775-4632-b817-dd5458e484ea" />
+  <Project Path="once/once.csproj" Id="5e1f7cc3-b275-419f-9c8c-901d7ef17a8f" />
+  <Project Path="quince/quince.csproj" Id="fdf8ebe1-a0e7-47de-8ac0-50e65e873703" />
+  <Project Path="seis/seis.csproj" Id="8fc09b6c-cc39-42e4-9eb9-cd1e0f5c221d" />
+  <Project Path="siete/siete.csproj" Id="601b3902-dc9a-4348-b9ac-7c4516f3cc35" />
+  <Project Path="trece/trece.csproj" Id="df6cb45e-22c8-4682-9808-cc1aad5b60b9" />
+  <Project Path="tres/tres.csproj" />
+  <Project Path="uno/uno.csproj" />
+  <Project Path="veinte/veinte.csproj" Id="c92aeff3-66f3-4ce2-b86e-816f894fa33c" />
+  <Project Path="veinticinco/veinticinco.csproj" Id="ed50980b-6f1b-465e-8fe6-25de581919a2" />
+  <Project Path="veinticuatro/veinticuatro.csproj" Id="9c0aeba8-f7a9-4ba1-9066-824aec72381a" />
+  <Project Path="veintidos/veintidos.csproj" Id="a6e90e14-4f33-4322-b037-0fa04a1b6a42" />
+  <Project Path="veintinuno/veintinuno.csproj" Id="751b6873-04d2-4990-b481-f33e1671c49a" />
+  <Project Path="veintitres/veintitres.csproj" Id="5554eb6b-ed93-4e61-a671-9bea931f305a" />
+</Solution>
